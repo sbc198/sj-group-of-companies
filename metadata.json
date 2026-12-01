@@ -1,0 +1,6 @@
+{
+  "name": "SJ GROUP OF COMPANIES",
+  "description": "AI-powered enterprise business ecosystem for SJ GROUP OF COMPANIES featuring corporate divisions, e-commerce, digital payments, customer portal, and administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

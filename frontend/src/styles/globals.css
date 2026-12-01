@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-sj-navy: #000080;
+  --color-sj-navy-deep: #071122;
+  --color-sj-navy-surface: #0B1D3A;
+  --color-sj-gold: #FFD700;
+  --color-sj-gold-burnished: #C9A227;
+  --color-sj-white: #FFFFFF;
+}
